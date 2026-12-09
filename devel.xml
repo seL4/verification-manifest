@@ -12,5 +12,5 @@
   <project name="isabelle" revision="ts-2025-2" />
   <project name="l4v" />
   <project name="polyml" path="HOL4/polyml" revision="successful-decompile"/>
-  <project name="seL4" revision="b5beeb37953ae1808515cce196139da1a529ce9b"/>
+  <project name="seL4" revision="670a84365640d2db2f8f2201c02a7cb0a480bf56"/>
 </manifest>
